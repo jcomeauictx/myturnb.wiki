@@ -3,8 +3,10 @@ To install `myturnb` on a _SeeedStudio BeagleBone Green Wireless_, firmware vers
 Connect to the BBGW by attaching a USB cable to it from your computer, and connect to it using the software recommended in the BBGW documentation. Here we are assuming Linux:
 
     jcomeau@aspire:~$ screen /dev/ttyACM0 115200
-[Login as `root`, no password required]
+
+[Login as `root`, no password required]  
 Shutdown and remove the services that use ports 80 and 3000.
+
     root@beaglebone:~# systemctl stop bonescript-autorun.service
     root@beaglebone:~# systemctl stop bonescript.service
     root@beaglebone:~# systemctl disable bonescript.socket
