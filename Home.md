@@ -1,3 +1,3 @@
 My Turn is meeting facilitation software with the goal of encouraging everyone to speak, and ensuring all speakers have equal opportunity to do so.
 
-Since basic usage is covered in the [readme](../README.md), this Wiki will document other aspects such as installation and design.
+Since basic usage is covered in the [readme](../), this Wiki will document other aspects such as installation and design.
