@@ -32,7 +32,7 @@ First install `forever` separately because, for some reason I haven't investigat
 
     root@beaglebone:~# npm install -g forever
 
-Then install `nginx` before `myturn`, and remove the default site from `sites-
+Then install `nginx` before `myturn`, and remove the default site from `sites-enabled`:
 
     root@beaglebone:~# apt-get update
     root@beaglebone:~# apt-get install nginx
