@@ -2,4 +2,5 @@ My Turn is meeting facilitation software with the goal of encouraging everyone t
 
 Since basic usage is covered in the [readme](../), this Wiki will document other aspects such as installation and design.
 
+[Installing on Latest BBGW](Installing%20on%20Latest%20BBGW)
 [Installing on BBGW](Installing%20on%20BBGW)
