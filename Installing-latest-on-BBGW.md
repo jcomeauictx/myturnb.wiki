@@ -45,7 +45,7 @@ Install `nginx` before `myturn`, and remove the default site from `sites-
     root@beaglebone:~# apt-get install nginx # (it should complete this time)
     root@beaglebone: # npm install jomeauictx/myturnb#beta
 
-You will need to edit the configuration file that was installed with myturnb: `nano /etc/nginx/sites-enabled/myturn-beta`. Change the line `listen 80;` to `listen 80 default_server`. Press the key combination Ctrl and X at the same time; when prompted, hit the Enter key twice.
+You will need to edit the configuration file that was installed with myturnb: `nano /etc/nginx/sites-enabled/myturn-beta`. Change the line `listen 80;` to `listen 80 default_server;`. Press the key combination Ctrl and X at the same time; when prompted, hit the Enter key twice.
 
 Now you can reenable the tether, connect your phone to the BeagleBone-MyTurn SSID, and run the application. If you don't see BeagleBone-MyTurn but instead see something like BeagleBone-08BB, use that instead. If it prompts for a password,
 the default is `BeagleBone`.
