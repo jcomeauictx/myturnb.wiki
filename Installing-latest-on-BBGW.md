@@ -48,10 +48,12 @@ You will need to edit the configuration file that was installed with myturnb: `n
 
     root@beaglebone:~# systemctl restart nginx
 
-Now you can reenable the tether, connect your phone to the BeagleBone-MyTurn SSID, and run the application. If you don't see BeagleBone-MyTurn but instead see something like BeagleBone-08BB, use that instead. If it prompts for a password,
-the default is `BeagleBone`.
+Now you can reenable the tether:
 
     root@beaglebone:~# connmanctl tether wifi on BeagleBone-MyTurn
+
+Connect your phone to the BeagleBone-MyTurn SSID, and run the application. If you don't see BeagleBone-MyTurn but instead see something like BeagleBone-08BB, use that instead. If it prompts for a password,
+the default is `BeagleBone`.
 
 Now check your phone, under Settings | Wifi there should be 3 vertical dots in
 the upper-right corner. Touching that should bring up Advanced as one of the
