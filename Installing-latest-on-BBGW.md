@@ -37,15 +37,16 @@ Connect to an AP for Internet access:
     #connmanctl> connect wifi_*_managed_psk  # (where * replaced by actual name)
     #connmanctl> quit
 
-Install `nginx` before `myturn`, and remove the default site from `sites-
+Install `nginx` before `myturn`, and remove the default site from `sites-enabled`:
 
     root@beaglebone:~# apt-get update
-    root@beaglebone:~# apt-get install nginx # (it will fail to complete)
+    root@beaglebone:~# apt-get install nginx
     root@beaglebone:~# rm /etc/nginx/sites-enabled/default
-    root@beaglebone:~# apt-get install nginx # (it should complete this time)
     root@beaglebone: # npm install jomeauictx/myturnb#beta
 
-You will need to edit the configuration file that was installed with myturnb: `nano /etc/nginx/sites-enabled/myturn-beta`. Change the line `listen 80;` to `listen 80 default_server;`. Press the key combination Ctrl and X at the same time; when prompted, hit the Enter key twice.
+You will need to edit the configuration file that was installed with myturnb: `nano /etc/nginx/sites-enabled/myturn-beta`. Change the line `listen 80;` to `listen 80 default_server;`. Press the key combination Ctrl and X at the same time; when prompted to save the buffer, hit the `y` key, then the Enter key. Then:
+
+    root@beaglebone:~# systemctl restart nginx
 
 Now you can reenable the tether, connect your phone to the BeagleBone-MyTurn SSID, and run the application. If you don't see BeagleBone-MyTurn but instead see something like BeagleBone-08BB, use that instead. If it prompts for a password,
 the default is `BeagleBone`.
