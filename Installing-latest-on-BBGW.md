@@ -8,7 +8,10 @@ Download the image "Jessie IoT (non-GUI) for BeagleBone via microSD card" from h
 
 Then plug in your microSD card to your computer. You may need to use a microSD to SDcard adapter, or a microSD to USB adapter. In either case, a new device should appear under /dev, in my case `/dev/sdd`. So to install the image I used the command `sudo dd if=~/downloads/bone-debian-8.7-iot-armhf-2017-03-19-4gb.img of=/dev/sdd`. Then I plugged the microSD card into the BeagleBone's slot.
 
-Connect to the BBGW by attaching a USB cable to it from your computer, and connect to it using the software recommended in the BBGW documentation. Here we are assuming Linux:
+Connect to the BBGW by attaching a USB cable to its microUSB port, the small
+port *under* the board, to the left of the 4 large USB-A ports, from your 
+computer; and connect to it using the software recommended in the BBGW 
+documentation. Here we are assuming Linux:
 
     jcomeau@aspire:~$ screen /dev/ttyACM0 115200
 
